@@ -12,26 +12,34 @@
 - Маквлан (**macvlan**) сети лучше всего использовать, когда вы переходите с VM/дедикейта на контейнеры или хотите, чтобы ваши контейнеры выглядели как физические хосты в вашей сети, каждый с уникальным MAC-адресом.
 
 # Commands
-### список сетей
-docker network ls
+* список сетей
 
-### создать сеть
-docker network create YOUR_NETWORK
+**docker network ls**
 
-### используется в docker run
-$ docker run --network YOUR_NETWORK ...
+* создать сеть
 
-### подключить контейнер к сети
-$ docker network connect YOUR_NETWORK YOUR_CONTAINER
+**docker network create YOUR_NETWORK**
 
-### отключить контейнер от сети
-$ docker network disconnect YOUR_NETWORK YOUR_CONTAINER
+* используется в docker run
 
-### вывести описание сети
-$ docker network inspect YOUR_NETWORK
+**$ docker run --network YOUR_NETWORK ...**
 
-### удалить сеть 
-$ docker network rm YOUR_NETWORK
+* подключить контейнер к сети
 
-### удалить все сети
-$ docker network prune
+**$ docker network connect YOUR_NETWORK YOUR_CONTAINER**
+
+* отключить контейнер от сети
+
+**$ docker network disconnect YOUR_NETWORK YOUR_CONTAINER**
+
+* вывести описание сети
+
+**$ docker network inspect YOUR_NETWORK**
+
+* удалить сеть 
+
+**$ docker network rm YOUR_NETWORK**
+
+* удалить все сети
+
+**$ docker network prune**
